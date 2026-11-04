@@ -1,6 +1,6 @@
 # Hello, I'm Kristian
 
-Currently studying (bachelor) information science at University of Bergen. Interestd in using my brain instead of letting AI use its "brain".
+Currently studying (bachelor) information science at University of Bergen. Interested in using my brain.
 
 ## What i do right now 
 - Virtual piano (music and web-dev combined)
