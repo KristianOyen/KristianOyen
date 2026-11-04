@@ -1,10 +1,10 @@
 # Hello, I'm Kristian
 
-Currently studying (bachelor) information science at University of Bergen. Interested in cyber-security, web-dev, low-level and so on.
+Currently studying (bachelor) information science at University of Bergen. Interestd in using my brain instead of letting AI use its "brain".
 
-## What I'm working on 
-- Passwordgenerator (low-level)
-- Virtual piano (web-dev)
+## What i do right now 
+- Virtual piano (music and web-dev combined)
+- dsa through neetcode
 
 ## Tech i use
 
