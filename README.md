@@ -4,7 +4,7 @@ Currently studying (bachelor) information science at University of Bergen. Inter
 
 ## What i do right now 
 - Virtual piano (music and web-dev combined)
-- dsa through neetcode
+- Data Structures and Algorithms through neetcode
 
 ## Tech i use
 
@@ -17,7 +17,7 @@ Currently studying (bachelor) information science at University of Bergen. Inter
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 ![Neovim](https://img.shields.io/badge/Neovim-57A143?style=flat&logo=neovim&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
 
 **Learning:**
 ![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
-![Javascript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
