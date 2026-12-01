@@ -1,9 +1,8 @@
 # Hello, I'm Kristian
 
-Currently studying (bachelor) information science at University of Bergen. Interested in using my brain.
+Studying BSc in information science at University of Bergen. 
 
 ## What i do right now 
-- Virtual piano (music and web-dev combined)
 - Data Structures and Algorithms through neetcode
 
 ## Tech i use
@@ -19,5 +18,3 @@ Currently studying (bachelor) information science at University of Bergen. Inter
 ![Neovim](https://img.shields.io/badge/Neovim-57A143?style=flat&logo=neovim&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
 
-**Learning:**
-![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
