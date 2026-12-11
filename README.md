@@ -4,7 +4,7 @@ Studying BSc in information science at University of Bergen.
 
 ## What i do right now 
 - Data Structures and Algorithms through neetcode
-
+- Learning C, through mini-git 
 ## Tech i use
 
 **Languages:**
@@ -17,4 +17,8 @@ Studying BSc in information science at University of Bergen.
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 ![Neovim](https://img.shields.io/badge/Neovim-57A143?style=flat&logo=neovim&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
+
+**learning**
+![C](https://shields.io)
+![C++](https://shields.io)
 
